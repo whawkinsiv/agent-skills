@@ -1,0 +1,160 @@
+/* Design tokens. Read DESIGN.md for the use of each token. */
+:root {
+  /* ---------- Color ---------- */
+  --color-bg: rgb(14, 14, 14);                    /* page and header background */
+  --color-surface: rgba(26, 25, 25, 0.6);         /* neutral cards: testimonial, FAQ item */
+  --color-surface-raised: rgb(26, 25, 25);        /* closing block above the footer */
+  --color-surface-inset: rgba(13, 13, 13, 0.5);   /* media frames inside cards */
+  --color-tile: rgb(25, 11, 48);                  /* icon tiles */
+  --color-tile-muted: rgb(20, 12, 31);            /* empty tiles at the row ends */
+  --color-text: rgb(255, 255, 255);
+  --color-text-soft: rgba(255, 255, 255, 0.9);    /* text on gradient cards */
+  --color-text-dim: rgba(255, 255, 255, 0.8);
+  --color-text-muted: rgb(209, 209, 209);         /* lead paragraphs on the page background */
+  --color-text-inverse: rgb(14, 14, 14);          /* text on white buttons */
+  --color-accent: rgb(255, 76, 226);              /* hover color only */
+  --color-accent-bright: rgb(252, 105, 255);      /* switch track, hand-drawn marks */
+  --color-brand: rgb(130, 23, 195);               /* solid call-to-action band */
+  --color-button: rgb(255, 255, 255);
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border-tile: rgba(180, 145, 255, 0.15);
+  --color-tag-bg: rgba(255, 255, 255, 0.15);
+
+  /* ---------- Gradient: large feature cards ---------- */
+  --gradient-violet: linear-gradient(52deg, rgb(123, 8, 213) 9.85%, rgb(57, 0, 83) 106.98%);
+  --gradient-magenta: linear-gradient(199deg, rgb(182, 17, 176) -9.68%, rgb(74, 0, 71) 109.7%);
+  --gradient-blue: linear-gradient(327deg, rgb(22, 76, 217) 4.25%, rgb(0, 37, 132) 74.87%);
+  --gradient-indigo: linear-gradient(138deg, rgb(76, 39, 225) 9.56%, rgb(47, 0, 123) 76.16%);
+  --gradient-magenta-diagonal: linear-gradient(to right bottom, rgb(74, 0, 71), rgb(182, 17, 176));
+  --gradient-purple-diagonal: linear-gradient(to right bottom, rgb(144, 51, 237), rgb(60, 0, 120));
+  --gradient-navy-diagonal: linear-gradient(to right bottom, rgb(0, 37, 132), rgb(36, 0, 94));
+  --gradient-indigo-diagonal: linear-gradient(to right bottom, rgb(76, 39, 225), rgb(47, 0, 123));
+  --gradient-deep-violet: linear-gradient(238deg, rgb(86, 8, 213), rgb(36, 0, 94));
+
+  /* ---------- Gradient: small statistic cards ---------- */
+  --gradient-stat-1: linear-gradient(to left, rgb(108, 16, 223), rgb(65, 0, 147));
+  --gradient-stat-2: linear-gradient(to left, rgb(145, 16, 223), rgb(75, 0, 134));
+  --gradient-stat-3: linear-gradient(to left, rgb(141, 0, 191), rgb(94, 0, 138));
+  --gradient-stat-4: linear-gradient(to left, rgb(20, 87, 219), rgb(0, 46, 166));
+  --gradient-stat-5: linear-gradient(to left, rgb(20, 39, 219), rgb(0, 41, 145));
+  --gradient-stat-6: linear-gradient(to left, rgb(71, 20, 219), rgb(38, 0, 145));
+
+  /* ---------- Gradient: effects ---------- */
+  --gradient-glow: linear-gradient(to right, rgb(130, 23, 195), rgb(76, 39, 225), rgb(182, 17, 176)); /* blurred, behind media */
+  --gradient-fade-left: linear-gradient(to right, rgb(14, 14, 14), rgba(11, 11, 11, 0));
+  --gradient-fade-right: linear-gradient(to left, rgb(14, 14, 14), rgba(11, 11, 11, 0));
+
+  /* ---------- Font family ---------- */
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+
+  /* ---------- Type scale: display font ---------- */
+  --type-h1-size: 70px;        --type-h1-line: 77px;        --type-h1-weight: 800;
+  --type-cta-size: 60px;       --type-cta-line: 66px;       --type-cta-weight: 700;
+  --type-h2-size: 48px;        --type-h2-line: 52.8px;      --type-h2-weight: 700;
+  --type-card-title-size: 38px; --type-card-title-line: 41.8px; --type-card-title-weight: 600;
+  --type-subhead-size: 34px;   --type-subhead-line: 37.4px; --type-subhead-weight: 700;
+  --type-h3-size: 30px;        --type-h3-line: 38px;        --type-h3-weight: 700;
+  --type-item-title-size: 24px; --type-item-title-line: 26.4px; --type-item-title-weight: 700;
+
+  /* ---------- Type scale: body font ---------- */
+  --type-lead-size: 22px;      --type-lead-line: 28.64px;   --type-lead-weight: 400;
+  --type-card-body-size: 22px; --type-card-body-line: 33px; --type-card-body-weight: 400;
+  --type-button-lg-size: 19px; --type-button-lg-line: 24.74px; --type-button-lg-weight: 500;
+  --type-body-size: 18px;      --type-body-line: 23.4px;    --type-body-weight: 400;
+  --type-quote-size: 18px;     --type-quote-line: 22.23px;  --type-quote-weight: 400;
+  --type-name-size: 18px;      --type-name-line: 20px;      --type-name-weight: 700;
+  --type-tag-size: 18px;       --type-tag-line: 23.44px;    --type-tag-weight: 500;   /* uppercase */
+  --type-ui-size: 16px;        --type-ui-line: 20.83px;     --type-ui-weight: 400;    /* navigation links */
+  --type-button-size: 16px;    --type-button-line: 24.74px; --type-button-weight: 500;
+  --type-small-size: 14px;     --type-small-line: 18.23px;  --type-small-weight: 400;
+  --type-caption-size: 12px;   --type-caption-line: 13px;   --type-caption-weight: 400;
+
+  /* ---------- Spacing ---------- */
+  --space-1: 6px;
+  --space-2: 8px;
+  --space-3: 12px;    /* gap between cards */
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 30px;    /* padding of neutral cards */
+  --space-8: 40px;    /* padding of gradient cards, grid gap */
+  --space-9: 60px;    /* heading to content */
+  --space-10: 90px;   /* section vertical padding */
+  --space-11: 120px;  /* vertical padding of a section that needs emphasis */
+
+  /* ---------- Layout ---------- */
+  --page-max: 1440px;
+  --content-max: 1320px;          /* 1360px section with 20px side padding */
+  --page-gutter: 20px;
+  --header-height: 81px;
+  --header-padding: 18px 60px;
+  --section-padding-y: 90px;
+  --text-max-lead: 771px;
+  --card-padding: 40px;           /* gradient cards */
+  --card-gap: 40px;               /* text block to media, inside a gradient card */
+  --text-max-heading: 768px;
+
+  /* ---------- Radius ---------- */
+  --radius-pill: 9999px;
+  --radius-panel: 32px;      /* gradient cards, large media panels */
+  --radius-tile: 30px;       /* icon tiles */
+  --radius-glow: 24px;
+  --radius-card: 20px;       /* neutral cards, statistic cards, video frame */
+  --radius-media: 16px;      /* media inside a gradient card */
+  --radius-app-icon: 27%;
+
+  /* ---------- Shadow ---------- */
+  --shadow-icon-ring: inset 0 0 0 1px rgba(255, 255, 255, 0.25);  /* the only shadow in the system */
+
+  /* ---------- Motion ---------- */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-emphasis: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 0.15s;
+  --duration-slow: 0.6s;
+  --duration-marquee: 40s;
+
+  /* ---------- Z-index ---------- */
+  --z-header: 9999;
+  --z-floating: 50;
+
+  /* Breakpoints (custom properties do not work in media queries):
+     640px  small  -> desktop type sizes start here
+     1024px large  -> desktop navigation and multi-column layouts start here
+     1360px wide   -> side-by-side feature cards start here */
+}
+
+/* Below 1024px: the header becomes compact. */
+@media (max-width: 1023px) {
+  :root {
+    --header-height: 60px;
+    --header-padding: 16px 20px;
+  }
+}
+
+/* Below 640px: mobile type scale and spacing. */
+@media (max-width: 639px) {
+  :root {
+    --type-h1-size: 40px;        --type-h1-line: 44px;
+    --type-cta-size: 40px;       --type-cta-line: 44px;
+    --type-h2-size: 30px;        --type-h2-line: 33px;
+    --type-card-title-size: 22px; --type-card-title-line: 24.2px;
+    --type-subhead-size: 22px;   --type-subhead-line: 24.2px;
+    --type-h3-size: 22px;        --type-h3-line: 28px;
+    --type-item-title-size: 20px; --type-item-title-line: 22px;
+    --type-lead-size: 18px;      --type-lead-line: 23.44px;
+    --type-card-body-size: 18px; --type-card-body-line: 27px;
+    --type-button-lg-size: 16px; --type-button-lg-line: 20.83px;
+    --type-tag-size: 14px;       --type-tag-line: 18.23px;
+
+    --section-padding-y: 50px;
+    --space-10: 50px;
+    --space-11: 64px;
+    --space-9: 40px;
+    --content-max: 100%;
+    --radius-panel: 24px;
+    --card-padding: 20px;
+    --card-gap: 20px;
+    --text-max-lead: 335px;
+  }
+}
